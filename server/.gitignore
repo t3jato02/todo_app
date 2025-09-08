@@ -1,0 +1,95 @@
+# -----------------------------
+# Yleiset Node / monorepo
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Lokit
+logs/
+*.log
+*.log.*
+
+# Prosessit
+pids/
+*.pid
+*.pid.lock
+*.seed
+
+# Paketointijätteet
+*.tgz
+
+# Git-merge -jäänteet
+*.orig
+*.rej
+
+# -----------------------------
+# Ympäristömuuttujat (.env)
+# -----------------------------
+# Juuri (frontend/Vite)
+.env
+.env.*
+!.env.example
+
+# Backend (server/)
+server/.env
+server/.env.*
+!server/.env.example
+
+# Paikalliset env-variantit (jos käytössä)
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# -----------------------------
+# Build / välimuistit
+# -----------------------------
+# Vite / yleinen frontend build
+dist/
+node_modules/.vite/
+.vite/
+.cache/
+.temp/
+.tmp/
+
+# CRA / muut buildit
+build/
+
+# Backend buildit (jos bundlaat)
+server/dist/
+server/build/
+
+# -----------------------------
+# Testit & kattavuus
+# -----------------------------
+coverage/
+.nyc_output/
+*.lcov
+
+# E2E-työkalujen tuotokset (jos käytössä)
+cypress/videos/
+cypress/screenshots/
+playwright-report/
+test-results/
+.playwright/
+
+# -----------------------------
+# Editorit & käyttöjärjestelmä
+# -----------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# -----------------------------
+# Server-kansio kohtaiset
+# -----------------------------
+server/node_modules/
+server/coverage/
+server/logs/
